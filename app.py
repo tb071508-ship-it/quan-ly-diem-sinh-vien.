@@ -23,7 +23,7 @@ data = {
 }
 
 df = pd.DataFrame(data)
-
+st.write("CÁC CỘT HIỆN CÓ:", df.columns.tolist())
 # 3. TÍNH ĐIỂM TỔNG KẾT
 df["Tong_ket"] = (
     0.2 * df["Chuyen_can"]
