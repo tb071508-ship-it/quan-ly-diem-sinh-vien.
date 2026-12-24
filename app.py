@@ -13,7 +13,7 @@ st.title("QUẢN LÝ ĐIỂM SINH VIÊN")
 
 # 2. TẠO DỮ LIỆU
 data = {
-    "Ho_ten": [
+    "Họ và tên": [
         "An", "Binh", "Chi", "Dung", "Ha",
         "Lan", "Minh", "Nam", "Phuc", "Trang"
     ],
@@ -75,8 +75,8 @@ col2.metric("Số sinh viên đạt", so_sv_dat)
 col3.metric("Điểm cao nhất", sv_cao_nhat["Tong_ket"])
 col4.metric("Điểm thấp nhất", sv_thap_nhat["Tong_ket"])
 
-st.write("Sinh viên cao nhất:", sv_cao_nhat["Ho_ten"])
-st.write("Sinh viên thấp nhất:", sv_thap_nhat["Ho_ten"])
+st.write("Sinh viên cao nhất:", sv_cao_nhat["Họ và tên"])
+st.write("Sinh viên thấp nhất:", sv_thap_nhat["Họ và tên"])
 
 # 7. CHỌN SINH VIÊN
 st.subheader("Tra cứu điểm sinh viên")
@@ -100,7 +100,7 @@ st.subheader("Biểu đồ điểm tổng kết")
 
 fig, ax = plt.subplots(figsize=(10, 5))
 
-ax.bar(df["Ho_ten"], df["Tong_ket"])
+ax.bar(df["Họ và tên"], df["Tổng kết"])
 
 ax.set_title("Điểm tổng kết của 10 sinh viên")
 ax.set_xlabel("Họ tên sinh viên")
