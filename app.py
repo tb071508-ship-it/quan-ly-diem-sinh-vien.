@@ -49,7 +49,7 @@ st.subheader("Bảng điểm sinh viên")
 
 st.dataframe(
     df.rename(columns={
-        "Ho_ten": "Họ tên",
+        "Ho_ten": "Họ và tên",
         "Chuyen_can": "Chuyên cần",
         "Giua_ky": "Giữa kỳ",
         "Cuoi_ky": "Cuối kỳ",
