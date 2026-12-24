@@ -83,17 +83,17 @@ st.subheader("Tra cứu điểm sinh viên")
 
 ten_sv = st.selectbox(
     "Chọn sinh viên:",
-    df["Ho_ten"]
+    df["Họ và tên"]
 )
 
-sv = df[df["Ho_ten"] == ten_sv].iloc[0]
+sv = df[df["Họ và tên"] == ten_sv].iloc[0]
 
-st.write("Họ tên:", sv["Ho_ten"])
-st.write("Điểm chuyên cần:", sv["Chuyen_can"])
-st.write("Điểm giữa kỳ:", sv["Giua_ky"])
-st.write("Điểm cuối kỳ:", sv["Cuoi_ky"])
-st.write("Điểm tổng kết:", round(sv["Tong_ket"], 2))
-st.write("Xếp loại:", sv["Xep_loai"])
+st.write("Họ và tên:", sv["Họ và tên"])
+st.write("Điểm chuyên cần:", sv["Chuyên cần"])
+st.write("Điểm giữa kỳ:", sv["Giữa kỳ"])
+st.write("Điểm cuối kỳ:", sv["Cuối kỳ"])
+st.write("Điểm tổng kết:", round(sv["Tổng kết"], 2))
+st.write("Xếp loại:", sv["Xếp loại"])
 
 # 8. BIỂU ĐỒ
 st.subheader("Biểu đồ điểm tổng kết")
